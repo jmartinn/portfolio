@@ -55,7 +55,7 @@ export default async function Page() {
             <Link
               key={post.slug}
               href={`/blog/${post.slug}`}
-              className="group -mx-3 flex rounded-lg px-3 py-3 transition-colors duration-200 hover:bg-muted/30"
+              className="group -mx-3 flex rounded-lg px-3 py-3 transition-colors duration-200 hover:bg-muted/15"
             >
               <div className="flex w-full items-start justify-between gap-4">
                 <div className="min-w-0 flex-1">
@@ -71,7 +71,7 @@ export default async function Page() {
                   )}
                 </div>
                 <div className="flex shrink-0 items-center gap-2">
-                  <span className="text-sm text-muted">
+                  <span className="text-sm text-muted-foreground">
                     {new Date(post.metadata.publishedAt).toLocaleDateString(
                       "en-US",
                       {
@@ -170,7 +170,7 @@ function WorkItem({
         <p className="text-sm text-muted-foreground">{role}</p>
       </div>
       <div className="flex shrink-0 items-center gap-2">
-        <span className="text-sm text-muted">{period}</span>
+        <span className="text-sm text-muted-foreground">{period}</span>
         {href && (
           <svg
             aria-hidden="true"
@@ -197,7 +197,7 @@ function WorkItem({
         href={href}
         target="_blank"
         rel="noopener noreferrer"
-        className="group -mx-3 block rounded-lg px-3 py-3 transition-colors duration-200 hover:bg-muted/30"
+        className="group -mx-3 block rounded-lg px-3 py-3 transition-colors duration-200 hover:bg-muted/15"
       >
         {content}
       </a>

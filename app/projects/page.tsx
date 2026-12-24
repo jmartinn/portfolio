@@ -71,7 +71,7 @@ export default function ProjectsPage() {
           ))}
         </div>
 
-        <p className="mt-12 text-sm text-muted">
+        <p className="mt-12 text-sm text-muted-foreground">
           More projects on{" "}
           <Link
             href="https://github.com/jmartinn"
@@ -141,7 +141,7 @@ function ProjectCard({
   if (href) {
     const isInternal = href.startsWith("/");
     const cardClassName =
-      "group -mx-3 block rounded-lg px-3 py-4 transition-colors duration-200 hover:bg-muted/30";
+      "group -mx-3 block rounded-lg px-3 py-4 transition-colors duration-200 hover:bg-muted/15";
 
     if (isInternal) {
       return (

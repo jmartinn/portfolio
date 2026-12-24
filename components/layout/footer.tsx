@@ -29,7 +29,7 @@ export function Footer() {
             </a>
           ))}
         </nav>
-        <p className="text-xs text-muted">
+        <p className="text-xs text-muted-foreground">
           &copy; {new Date().getFullYear()} &middot; Juan Pedro Martin
         </p>
       </div>

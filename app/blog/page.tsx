@@ -31,7 +31,7 @@ export default async function BlogPage() {
           <Link
             key={post.slug}
             href={`/blog/${post.slug}`}
-            className="group -mx-3 rounded-lg px-3 py-4 transition-colors duration-200 hover:bg-muted/30"
+            className="group -mx-3 rounded-lg px-3 py-4 transition-colors duration-200 hover:bg-muted/15"
           >
             <article className="flex flex-col gap-1 sm:flex-row sm:items-start sm:justify-between sm:gap-4">
               <div className="min-w-0 flex-1">
@@ -49,7 +49,7 @@ export default async function BlogPage() {
               <div className="flex shrink-0 items-center gap-2">
                 <time
                   dateTime={post.metadata.publishedAt}
-                  className="text-sm text-muted"
+                  className="text-sm text-muted-foreground"
                 >
                   {new Date(post.metadata.publishedAt).toLocaleDateString(
                     "en-US",
