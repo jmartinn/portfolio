@@ -10,7 +10,18 @@ const blobHostname = new URL(
     "https://unset.public.blob.vercel-storage.com"
 ).hostname;
 
+// React needs eval in development only.
+const devScripts = process.env.NODE_ENV === "development"
+  ? "'unsafe-eval' https://va.vercel-scripts.com"
+  : "";
+
+// Inline scripts stay allowed: a nonce would force every page to render per request.
 const ContentSecurityPolicy = `
+    default-src 'self';
+    script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://vercel.live ${devScripts};
+    object-src 'none';
+    base-uri 'self';
+    form-action 'self';
     style-src 'self' 'unsafe-inline';
     img-src * blob: data:;
     media-src 'self' https://*.public.blob.vercel-storage.com;
