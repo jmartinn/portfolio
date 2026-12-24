@@ -9,13 +9,6 @@ import { bold, dim, heading, mdxToPlain, sideBySide, wrap } from "./text";
 
 const SITE = "jmartinn.com";
 
-const sortedPosts = async () =>
-  (await getBlogPosts()).sort(
-    (a, b) =>
-      new Date(b.metadata.publishedAt).getTime() -
-      new Date(a.metadata.publishedAt).getTime()
-  );
-
 function footer(): string {
   return dim(
     `text-mode edition — the one with the sounds is at https://${SITE}`
@@ -24,7 +17,7 @@ function footer(): string {
 
 /** The homepage: a neofetch-style card, recent writing, and curl hints. */
 export async function renderHome(): Promise<string> {
-  const posts = (await sortedPosts()).slice(0, 3);
+  const posts = (await getBlogPosts()).slice(0, 3);
 
   const info = [
     bold("jmartinn"),
@@ -65,7 +58,7 @@ export async function renderHome(): Promise<string> {
 
 /** The full blog index. */
 export async function renderBlogIndex(): Promise<string> {
-  const posts = await sortedPosts();
+  const posts = await getBlogPosts();
 
   const list = posts
     .map(

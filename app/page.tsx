@@ -6,13 +6,7 @@ import { getBlogPosts } from "@/lib/db/blog";
 import avatar from "@/public/images/avatar.jpeg";
 
 export default async function Page() {
-  const posts = (await getBlogPosts())
-    .sort(
-      (a, b) =>
-        new Date(b.metadata.publishedAt).getTime() -
-        new Date(a.metadata.publishedAt).getTime()
-    )
-    .slice(0, 3);
+  const posts = (await getBlogPosts()).slice(0, 3);
 
   return (
     <>
