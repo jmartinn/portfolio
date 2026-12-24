@@ -39,8 +39,8 @@ importers:
         specifier: ^0.2.10
         version: 0.2.10
       geist:
-        specifier: ^1.10.0
-        version: 1.10.0(next@16.5.3(@babel/core@7.29.21)(@types/node@22.20.8)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))
+        specifier: 1.5.1
+        version: 1.5.1(next@16.5.3(@babel/core@7.29.21)(@types/node@22.20.8)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))
       motion:
         specifier: ^15.0.3
         version: 15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -1834,13 +1834,10 @@ packages:
   functions-have-names@1.2.3:
     resolution: {integrity: sha512-xckBUXyTIqT97tq2x2AMb+g163b5JFysYk0x4qxNFwbfQkmNZoiRHb6sPzI9/QV33WeuvVYBUIiD4NzNIyqaRQ==}
 
-  geist@1.10.0:
-    resolution: {integrity: sha512-se//HRh8eqvCv5jtWppNgmtAegg9tDHEfLJJcd7uJTDD0PLNwD3HcLQISGXzksmKGEEqSOK2mAxU3foHLI1fjQ==}
+  geist@1.5.1:
+    resolution: {integrity: sha512-mAHZxIsL2o3ZITFaBVFBnwyDOw+zNLYum6A6nIjpzCGIO8QtC3V76XF2RnZTyLx1wlDTmMDy8jg3Ib52MIjGvQ==}
     peerDependencies:
       next: '>=13.2.0'
-    peerDependenciesMeta:
-      next:
-        optional: true
 
   generator-function@2.0.1:
     resolution: {integrity: sha512-SFdFmIJi+ybC0vjlHN0ZGVGHc3lgE0DxPAT0djjVg+kjOnSqclqmj0KQ7ykTOLP6YxoqOvuAODGdcHJn+43q3g==}
@@ -4928,8 +4925,8 @@ snapshots:
 
   functions-have-names@1.2.3: {}
 
-  geist@1.10.0(next@16.5.3(@babel/core@7.29.21)(@types/node@22.20.8)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)):
-    optionalDependencies:
+  geist@1.5.1(next@16.5.3(@babel/core@7.29.21)(@types/node@22.20.8)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)):
+    dependencies:
       next: 16.5.3(@babel/core@7.29.21)(@types/node@22.20.8)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
 
   generator-function@2.0.1: {}
