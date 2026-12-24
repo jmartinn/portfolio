@@ -1,5 +1,7 @@
 // Application-wide configuration: timeouts, intervals, and limits.
 
+export const SITE_URL = "https://www.jmartinn.com";
+
 // Spotify recommends polling no more than once every 30s.
 export const SPOTIFY_POLL_INTERVAL = 30_000;
 

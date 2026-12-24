@@ -13,6 +13,7 @@ import { Footer } from "@/components/layout/footer";
 import { Nav } from "@/components/layout/nav";
 import { ThemeProvider } from "@/components/theme-provider";
 import { ViewTransition } from "@/components/view-transition";
+import { SITE_URL } from "@/lib/constants";
 import { cn } from "@/lib/utils";
 
 const newsreader = Newsreader({
@@ -28,21 +29,24 @@ const caveat = Caveat({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://www.jmartinn.com"),
+  metadataBase: new URL(SITE_URL),
   title: {
     default: "Juan Pedro Martin",
     template: "%s | Juan Pedro Martin",
   },
   description:
     "Frontend engineer at a startup. Writing about web development and the things I learn along the way.",
+  // "./" resolves against each page's own path, so every route is canonical
+  // for itself rather than for the homepage.
   alternates: {
-    canonical: "https://www.jmartinn.com",
+    canonical: "./",
+    types: { "application/rss+xml": "/rss" },
   },
   openGraph: {
     title: "Juan Pedro Martin",
     description:
       "Frontend engineer at a startup. Writing about web development and the things I learn along the way.",
-    url: "https://www.jmartinn.com",
+    url: "./",
     siteName: "Juan Pedro Martin",
     locale: "en_US",
     type: "website",

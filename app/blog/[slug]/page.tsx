@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 
 import { ScrollMarkers } from "@/components/blog/scroll-markers";
 import { ViewTransition } from "@/components/view-transition";
+import { SITE_URL } from "@/lib/constants";
 import { getBlogPost, getBlogPosts } from "@/lib/db/blog";
 import { formatDate } from "@/lib/utils";
 
@@ -49,7 +50,7 @@ export async function generateMetadata({
   const { metadata } = postData;
 
   const publishedTime = new Date(metadata.publishedAt).toISOString();
-  const ogImage = `https://www.jmartinn.com/og?title=${encodeURIComponent(metadata.title)}`;
+  const ogImage = `${SITE_URL}/og?title=${encodeURIComponent(metadata.title)}`;
 
   return {
     title: metadata.title,
@@ -61,7 +62,7 @@ export async function generateMetadata({
       description: metadata.summary,
       type: "article",
       publishedTime: publishedTime,
-      url: `https://www.jmartinn.com/blog/${slug}`,
+      url: `${SITE_URL}/blog/${slug}`,
       siteName: "Juan Pedro Martin",
       images: [
         {
@@ -110,14 +111,14 @@ export default async function Blog({ params }: { params: Params }) {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "BlogPosting",
-    "@id": `https://jmartinn.com/blog/${slug}`,
+    "@id": `${SITE_URL}/blog/${slug}`,
     headline: metadata.title,
     description: metadata.summary,
     author: {
       "@type": "Person",
-      "@id": "https://jmartinn.com/#person",
+      "@id": `${SITE_URL}/#person`,
       name: "Juan Pedro Martin",
-      url: "https://jmartinn.com",
+      url: SITE_URL,
       sameAs: [
         "https://x.com/jmartinn",
         "https://github.com/jmartinn",
@@ -127,15 +128,17 @@ export default async function Blog({ params }: { params: Params }) {
     publisher: {
       "@type": "Person",
       name: "Juan Pedro Martin",
-      url: "https://jmartinn.com",
+      url: SITE_URL,
     },
     datePublished: new Date(metadata.publishedAt).toISOString(),
-    dateModified: new Date(metadata.publishedAt).toISOString(),
+    dateModified: new Date(
+      metadata.updatedAt ?? metadata.publishedAt
+    ).toISOString(),
     mainEntityOfPage: {
       "@type": "WebPage",
-      "@id": `https://jmartinn.com/blog/${slug}`,
+      "@id": `${SITE_URL}/blog/${slug}`,
     },
-    url: `https://jmartinn.com/blog/${slug}`,
+    url: `${SITE_URL}/blog/${slug}`,
     keywords: metadata.keywords,
     timeRequired: `PT${readingTime.replace(" min read", "")}M`,
     inLanguage: "en-US",
