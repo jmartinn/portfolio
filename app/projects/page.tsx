@@ -116,8 +116,8 @@ function ProjectCard({
           ))}
         </div>
       </div>
-      {href && (
-        <div className="flex shrink-0 items-center gap-2 self-start">
+      <div className="size-4 shrink-0 self-start">
+        {href && (
           <svg
             aria-hidden="true"
             className="size-4 text-muted opacity-0 transition-[opacity,transform] duration-200 ease-out group-hover:translate-x-0.5 group-hover:opacity-100"
@@ -132,8 +132,8 @@ function ProjectCard({
               d="M7 17L17 7M17 7H7M17 7v10"
             />
           </svg>
-        </div>
-      )}
+        )}
+      </div>
     </div>
   );
 
