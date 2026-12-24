@@ -10,7 +10,7 @@ interface TrackInfo {
   song: string;
   isPlaying: boolean;
   cover: string;
-  songUrl?: string;
+  songUrl: string;
 }
 
 const fetcher = (url: string) =>
@@ -53,18 +53,22 @@ export function NowPlaying() {
         <span className="relative inline-flex size-2 rounded-full bg-accent" />
       </span>
       <span>
-        Listening to{" "}
-        <a
-          href={trackInfo.songUrl || "#"}
-          target="_blank"
-          rel="noopener noreferrer"
-          className={cn(
-            "font-medium text-foreground underline decoration-muted underline-offset-2",
-            "transition-colors hover:decoration-accent"
-          )}
-        >
-          {trackInfo.song}
-        </a>{" "}
+        Listening to {/* Local files have no Spotify page to link to. */}
+        {trackInfo.songUrl ? (
+          <a
+            href={trackInfo.songUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className={cn(
+              "font-medium text-foreground underline decoration-muted underline-offset-2",
+              "transition-colors hover:decoration-accent"
+            )}
+          >
+            {trackInfo.song}
+          </a>
+        ) : (
+          <span className="font-medium text-foreground">{trackInfo.song}</span>
+        )}{" "}
         by {trackInfo.artist}
       </span>
     </p>

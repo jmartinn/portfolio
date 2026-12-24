@@ -5,9 +5,16 @@ type Track = {
   artist: string;
   song: string;
   cover: string;
+  songUrl: string;
 };
 
-const IDLE: Track = { isPlaying: false, artist: "", song: "", cover: "" };
+const IDLE: Track = {
+  isPlaying: false,
+  artist: "",
+  song: "",
+  cover: "",
+  songUrl: "",
+};
 
 function respond(trackInfo: Track) {
   return Response.json(
@@ -70,6 +77,7 @@ export async function GET() {
       artist: data.item.artists[0].name,
       song: data.item.name,
       cover: data.item.album.images[0]?.url ?? "",
+      songUrl: data.item.external_urls?.spotify ?? "",
     });
   } catch (error) {
     // The widget is decoration: log the cause, show visitors the idle state.
