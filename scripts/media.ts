@@ -157,7 +157,7 @@ function buildSnippet(opts: {
   const attrs: string[] = [
     `slug="${opts.slug}"`,
     `src="${opts.filename}"`,
-    `alt="${opts.alt.replace(/"/g, '\\"')}"`,
+    `alt="${opts.alt.replace(/"/g, "&quot;")}"`,
   ];
   if (opts.kind === "image") {
     attrs.push(`width={${opts.width}}`, `height={${opts.height}}`);
@@ -166,7 +166,7 @@ function buildSnippet(opts: {
   }
   const asset = `<Asset ${attrs.join(" ")} />`;
   if (!opts.caption) return asset;
-  return `<Figure caption="${opts.caption.replace(/"/g, '\\"')}">\n  ${asset}\n</Figure>`;
+  return `<Figure caption="${opts.caption.replace(/"/g, "&quot;")}">\n  ${asset}\n</Figure>`;
 }
 
 async function main() {
