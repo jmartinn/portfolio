@@ -4,6 +4,12 @@ import createMDX from "@next/mdx";
  * @typedef {import('next').NextConfig} NextConfig
  */
 
+// Only this site's own Blob store may be optimized, not every store on Vercel.
+const blobHostname = new URL(
+  process.env.NEXT_PUBLIC_BLOB_BASE_URL ??
+    "https://unset.public.blob.vercel-storage.com"
+).hostname;
+
 const ContentSecurityPolicy = `
     style-src 'self' 'unsafe-inline';
     img-src * blob: data:;
@@ -51,23 +57,15 @@ const nextConfig = {
     remotePatterns: [
       {
         protocol: "https",
-        hostname: "res.cloudinary.com",
-        pathname: "**",
-      },
-      {
-        protocol: "https",
         hostname: "i.scdn.co",
         pathname: "**",
       },
       {
         protocol: "https",
-        hostname: "*.public.blob.vercel-storage.com",
+        hostname: blobHostname,
         pathname: "**",
       },
     ],
-    dangerouslyAllowSVG: true,
-    contentDispositionType: "attachment",
-    contentSecurityPolicy: "default-src 'self'; script-src 'none'; sandbox;",
   },
   async headers() {
     return [
