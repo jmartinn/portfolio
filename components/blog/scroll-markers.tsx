@@ -94,7 +94,7 @@ export function ScrollMarkers() {
                 aria-label={`Jump to: ${s.text}`}
                 className="group/tick pointer-events-auto flex items-center gap-3 py-1.5"
               >
-                <span className="-translate-x-1 text-xs whitespace-nowrap text-muted-foreground opacity-0 transition-[opacity,transform] duration-200 ease-out group-hover/tick:translate-x-0 group-hover/tick:opacity-100">
+                <span className="-translate-x-1 text-xs whitespace-nowrap text-muted-foreground opacity-0 transition-[opacity,translate] duration-200 ease-out group-hover/tick:translate-x-0 group-hover/tick:opacity-100">
                   {s.text}
                 </span>
                 <span
