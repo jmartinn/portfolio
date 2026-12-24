@@ -42,7 +42,7 @@ export default function UsesPage() {
           <li>
             <strong>Neovim</strong> (
             <a
-              href="https://github.com/jmartinn/dotfiles/tree/main/.config/nvim"
+              href="https://github.com/jmartinn/dotfiles/tree/HEAD/.config/nvim"
               target="_blank"
               rel="noopener noreferrer"
             >

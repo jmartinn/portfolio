@@ -34,7 +34,6 @@ const projects = [
     description:
       "An open-source payment gateway inspired by Stripe. Currently on ice.",
     tech: ["TypeScript", "Next.js", "PostgreSQL"],
-    href: "https://github.com/jmartinn/strapex",
   },
   {
     title: "Portfolio",
@@ -47,7 +46,7 @@ const projects = [
     description:
       "A C++ experiment that converts video frames to ASCII art in real-time. Pure fun.",
     tech: ["C++", "OpenCV"],
-    href: "https://github.com/jmartinn/video-to-ascii",
+    href: "https://github.com/jmartinn/vid-to-ascii",
   },
 ];
 
