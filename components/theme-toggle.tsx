@@ -42,7 +42,7 @@ export function ThemeToggle() {
       className={cn(
         "relative flex size-8 items-center justify-center rounded-md",
         "text-muted-foreground transition-colors duration-200 hover:text-foreground",
-        "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent/50 focus-visible:ring-offset-2 focus-visible:ring-offset-background"
+        "focus-visible:ring-2 focus-visible:ring-accent/50 focus-visible:ring-offset-2 focus-visible:ring-offset-background focus-visible:outline-hidden"
       )}
       whileHover={{ scale: 1.05 }}
       whileTap={{ scale: 0.97 }}

@@ -110,7 +110,7 @@ function ProjectCard({
           {tech.map((t) => (
             <span
               key={t}
-              className="rounded-md bg-foreground/[0.04] px-2 py-0.5 text-xs text-muted-foreground"
+              className="rounded-md bg-foreground/4 px-2 py-0.5 text-xs text-muted-foreground"
             >
               {t}
             </span>

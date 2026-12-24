@@ -67,7 +67,7 @@ export function ScrollMarkers() {
   return (
     <nav
       aria-label="Sections on this page"
-      className="pointer-events-none fixed right-6 top-1/2 z-20 hidden -translate-y-1/2 lg:block"
+      className="pointer-events-none fixed top-1/2 right-6 z-20 hidden -translate-y-1/2 lg:block"
     >
       <ul className="flex flex-col items-end gap-3.5">
         {sections.map((s, i) => {
@@ -94,7 +94,7 @@ export function ScrollMarkers() {
                 aria-label={`Jump to: ${s.text}`}
                 className="group/tick pointer-events-auto flex items-center gap-3 py-1.5"
               >
-                <span className="-translate-x-1 whitespace-nowrap text-xs text-muted-foreground opacity-0 transition-[opacity,transform] duration-200 ease-out group-hover/tick:translate-x-0 group-hover/tick:opacity-100">
+                <span className="-translate-x-1 text-xs whitespace-nowrap text-muted-foreground opacity-0 transition-[opacity,transform] duration-200 ease-out group-hover/tick:translate-x-0 group-hover/tick:opacity-100">
                   {s.text}
                 </span>
                 <span

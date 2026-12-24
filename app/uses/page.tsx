@@ -17,7 +17,7 @@ export default function UsesPage() {
         </p>
       </section>
 
-      <article className="prose prose-neutral max-w-none dark:prose-invert">
+      <article className="prose max-w-none prose-neutral dark:prose-invert">
         <h2 className="font-serif">Computer / Office</h2>
         <ul>
           <li>

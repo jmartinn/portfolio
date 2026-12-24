@@ -15,8 +15,8 @@ const eslintConfig = defineConfig([
     settings: {
       // Tailwind CSS settings
       tailwindcss: {
-        callees: ["cn", "cva"],
-        config: "tailwind.config.ts",
+        functions: ["cn"],
+        cssConfigPath: `${import.meta.dirname}/app/globals.css`,
       },
       // Import plugin settings for TypeScript resolution
       "import/parsers": {

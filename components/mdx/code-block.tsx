@@ -30,7 +30,7 @@ export function CodeBlock(props: React.HTMLAttributes<HTMLPreElement>) {
   };
 
   return (
-    <div className="group relative mb-4 mt-6">
+    <div className="group relative mt-6 mb-4">
       <pre
         ref={preRef}
         className="overflow-x-auto rounded-lg border bg-muted p-4 text-sm [&_code]:bg-transparent [&_code]:p-0 [&_code]:text-sm [&_code]:font-normal"
@@ -41,10 +41,10 @@ export function CodeBlock(props: React.HTMLAttributes<HTMLPreElement>) {
         onClick={copy}
         aria-label={copied ? "Copied" : "Copy code"}
         className={cn(
-          "absolute right-2 top-2 flex size-7 items-center justify-center rounded-md border border-foreground/10 bg-transparent",
+          "absolute top-2 right-2 flex size-7 items-center justify-center rounded-md border border-foreground/10 bg-transparent",
           "text-muted-foreground transition-[color,background-color,opacity] duration-200 hover:bg-foreground/5 hover:text-foreground",
-          "opacity-0 focus-visible:opacity-100 group-hover:opacity-100",
-          "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent/50"
+          "opacity-0 group-hover:opacity-100 focus-visible:opacity-100",
+          "focus-visible:ring-2 focus-visible:ring-accent/50 focus-visible:outline-hidden"
         )}
       >
         <AnimatePresence mode="wait" initial={false}>

@@ -38,7 +38,7 @@ export function Nav() {
                 {isActive && (
                   <motion.span
                     layoutId="nav-indicator"
-                    className="absolute inset-0 rounded-md bg-foreground/[0.06]"
+                    className="absolute inset-0 rounded-md bg-foreground/6"
                     transition={{
                       type: "spring",
                       duration: 0.35,

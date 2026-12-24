@@ -21,8 +21,8 @@ export default function AboutPage() {
         </p>
       </section>
 
-      <article className="prose prose-neutral max-w-none dark:prose-invert">
-        <div className="float-right mb-4 ml-6 mt-1 size-32 shrink-0 overflow-hidden rounded-full sm:ml-8 sm:size-48">
+      <article className="prose max-w-none prose-neutral dark:prose-invert">
+        <div className="float-right mt-1 mb-4 ml-6 size-32 shrink-0 overflow-hidden rounded-full sm:ml-8 sm:size-48">
           <Image
             alt="Juan Pedro Martin"
             className="size-full scale-[1.4] object-cover"

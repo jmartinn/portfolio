@@ -176,7 +176,7 @@ export default async function Blog({ params }: { params: Params }) {
         </Link>
 
         <ViewTransition name={`post-title-${slug}`}>
-          <h1 className="mb-4 text-balance font-serif text-3xl font-medium tracking-tight text-foreground">
+          <h1 className="mb-4 font-serif text-3xl font-medium tracking-tight text-balance text-foreground">
             {metadata.title}
           </h1>
         </ViewTransition>
@@ -190,7 +190,7 @@ export default async function Blog({ params }: { params: Params }) {
         </div>
       </header>
 
-      <article className="prose prose-neutral prose-quoteless max-w-none dark:prose-invert">
+      <article className="prose max-w-none prose-quoteless prose-neutral dark:prose-invert">
         <MDXContent />
       </article>
 

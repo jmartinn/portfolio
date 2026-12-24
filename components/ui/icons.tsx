@@ -129,7 +129,7 @@ export const Icons = {
       data-name="Layer 2"
       viewBox="0 0 497.43 301.67"
       width="14"
-      className="!mr-1"
+      className="mr-1!"
       height="14"
       {...props}
     >
