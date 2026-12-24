@@ -1,15 +1,16 @@
 import { ImageResponse } from "next/og";
 import { NextRequest } from "next/server";
 
-import { sanitizeTitle } from "@/lib/validation";
+import { OG_TITLE_MAX_LENGTH } from "@/lib/constants";
 
 export const runtime = "edge";
 
 export async function GET(req: NextRequest) {
   const { searchParams } = req.nextUrl;
-  const rawTitle = searchParams.get("title");
-
-  const postTitle = sanitizeTitle(rawTitle, 100);
+  const postTitle = (searchParams.get("title")?.trim() || "Blog Post").slice(
+    0,
+    OG_TITLE_MAX_LENGTH
+  );
 
   const font = fetch(
     new URL("../../../public/fonts/Montserrat-Semibold.ttf", import.meta.url)

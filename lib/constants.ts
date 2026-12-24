@@ -19,6 +19,4 @@ export const READING_SPEED_WPM = 200;
 // Keep OG titles within the image layout and guard against abuse.
 export const OG_TITLE_MAX_LENGTH = 100;
 
-export const MAX_STRING_LENGTH = 200;
-
 export const MAX_SLUG_LENGTH = 100;
