@@ -66,11 +66,6 @@ export function mdxToPlain(raw: string): string {
       /<Figure\s+caption="([^"]*)"\s*>[\s\S]*?<\/Figure>/g,
       (_, caption: string) => `[figure: ${caption.replace(/\s+/g, " ")}]`
     )
-    // <StaticTweet id="..." /> -> a link that actually works in a terminal
-    .replace(
-      /<StaticTweet\s+id="(\d+)"\s*\/>/g,
-      "[tweet: https://x.com/i/status/$1]"
-    )
     // Any other component, self-closing or paired -> named placeholder
     .replace(
       /<([A-Z]\w*)[^>]*\/>/g,
@@ -120,7 +115,10 @@ export function mdxToPlain(raw: string): string {
     }
   }
 
-  return out.join("\n").replace(/\n{3,}/g, "\n\n").trim();
+  return out
+    .join("\n")
+    .replace(/\n{3,}/g, "\n\n")
+    .trim();
 }
 
 /** Human label for a JSX component placeholder. */

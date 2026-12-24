@@ -12,7 +12,6 @@ import { ErrorBoundary } from "@/components/error-boundary";
 import { Footer } from "@/components/layout/footer";
 import { Nav } from "@/components/layout/nav";
 import { ThemeProvider } from "@/components/theme-provider";
-import { Toaster } from "@/components/ui/toaster";
 import { ViewTransition } from "@/components/view-transition";
 import { cn } from "@/lib/utils";
 
@@ -141,12 +140,11 @@ export default function RootLayout({
             <Nav />
             <ErrorBoundary>
               <main id="main-content">
-              <ViewTransition>{children}</ViewTransition>
-            </main>
+                <ViewTransition>{children}</ViewTransition>
+              </main>
             </ErrorBoundary>
             <Footer />
           </div>
-          <Toaster />
         </ThemeProvider>
         <Analytics />
         <SpeedInsights />

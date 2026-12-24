@@ -11,7 +11,6 @@ import { Figure } from "@/components/blog/figure";
 import { MarginNote, Sidenote } from "@/components/blog/sidenote";
 import { Asset } from "@/components/mdx/asset";
 import { CodeBlock } from "@/components/mdx/code-block";
-import { TweetComponent } from "@/components/tweet/tweet";
 
 interface TableProps {
   data: {
@@ -186,7 +185,6 @@ export function useMDXComponents(components: MDXComponents): MDXComponents {
     Callout,
     ProsCard,
     ConsCard,
-    StaticTweet: TweetComponent,
     Figure,
     Sidenote,
     MarginNote,
