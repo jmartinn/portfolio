@@ -1,36 +1,28 @@
-import { createClient } from "@supabase/supabase-js";
-import { NextResponse } from "next/server";
+import { RESUME_REVALIDATE_SECONDS } from "@/lib/constants";
 
-const supabase = createClient(
-  process.env.NEXT_PUBLIC_SUPABASE_URL!,
-  process.env.SUPABASE_SERVICE_ROLE_KEY!
-);
-
+/**
+ * Serves the PDF that the jmartinn/resume workflow uploads to Vercel Blob on
+ * every push, so updating the resume never needs a deploy here.
+ */
 export async function GET() {
-  try {
-    const { data, error } = await supabase.storage
-      .from("resume")
-      .download("main.pdf");
+  const base = process.env.NEXT_PUBLIC_BLOB_BASE_URL?.replace(/\/$/, "");
+  const response = await fetch(`${base}/resume/main.pdf`, {
+    next: { revalidate: RESUME_REVALIDATE_SECONDS },
+  }).catch(() => null);
 
-    if (error) {
-      throw error;
-    }
-
-    const headers = new Headers();
-    headers.set("Content-Type", "application/pdf");
-    headers.set(
-      "Content-Disposition",
-      'attachment; filename="juan-pedro-martin-resume.pdf"'
-    );
-
-    return new NextResponse(data, {
-      status: 200,
-      headers,
+  if (!response?.ok) {
+    console.error("Resume unavailable:", response?.status ?? "fetch failed");
+    return new Response("The resume is unavailable right now.\n", {
+      status: 503,
+      headers: { "Content-Type": "text/plain; charset=utf-8" },
     });
-  } catch (error) {
-    console.error("Error fetching resume:", error);
-    return NextResponse.redirect(
-      new URL("/404", process.env.NEXT_PUBLIC_APP_URL)
-    );
   }
+
+  return new Response(response.body, {
+    headers: {
+      "Content-Type": "application/pdf",
+      "Content-Disposition":
+        'attachment; filename="juan-pedro-martin-resume.pdf"',
+    },
+  });
 }

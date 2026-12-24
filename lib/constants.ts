@@ -14,6 +14,8 @@ export const SPOTIFY_TOKEN_TTL = 3_550;
 // ISR: regenerate blog posts at most once per hour.
 export const BLOG_REVALIDATE_SECONDS = 3_600;
 
+export const RESUME_REVALIDATE_SECONDS = 3_600;
+
 export const READING_SPEED_WPM = 200;
 
 // Keep OG titles within the image layout and guard against abuse.
