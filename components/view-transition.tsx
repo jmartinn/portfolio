@@ -7,9 +7,8 @@ interface ViewTransitionProps {
   name?: string;
 }
 
-// React's experimental view-transition component (enabled via
-// experimental.viewTransition in next.config.mjs). @types/react doesn't
-// declare it yet, so the export is typed here with the props we use.
+// React's view-transition component. The export is typed here with only the
+// props we use.
 export const ViewTransition = (
   React as unknown as {
     ViewTransition: React.ComponentType<ViewTransitionProps>;
