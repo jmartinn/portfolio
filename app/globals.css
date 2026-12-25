@@ -276,6 +276,20 @@ table {
   }
 }
 
+/* The footer's record: two streaks of light over fine grooves. */
+.vinyl {
+  background:
+    conic-gradient(
+      from 20deg,
+      transparent 8%,
+      rgb(255 255 255 / 0.16) 14%,
+      transparent 20% 58%,
+      rgb(255 255 255 / 0.16) 64%,
+      transparent 70%
+    ),
+    repeating-radial-gradient(circle, #161514 0 1px, #24221f 1px 2px);
+}
+
 /* Diagram system — build-in choreography for hand-drawn blog diagrams.
    The <Diagram> wrapper flips data-dg from "ready" (hidden) to "in"
    (animate) when scrolled into view; elements stagger via --dg-s
