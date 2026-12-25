@@ -65,7 +65,7 @@ const nextConfig = {
     remotePatterns: [
       {
         protocol: "https",
-        hostname: "i.scdn.co",
+        hostname: "*.mzstatic.com",
         pathname: "**",
       },
       {

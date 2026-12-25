@@ -2,14 +2,14 @@
 
 export const SITE_URL = "https://www.jmartinn.com";
 
-// Spotify recommends polling no more than once every 30s.
-export const SPOTIFY_POLL_INTERVAL = 30_000;
+// Matches how long /api/track is cached, so faster polling gains nothing.
+export const TRACK_POLL_INTERVAL = 30_000;
 
 // SWR dedup window; requests within it reuse cached data.
-export const SPOTIFY_DEDUP_INTERVAL = 5_000;
+export const TRACK_DEDUP_INTERVAL = 5_000;
 
-// Expire ~50s before the real 1-hour token TTL as a safety buffer.
-export const SPOTIFY_TOKEN_TTL = 3_550;
+// A song's artwork doesn't change; look each one up once a week at most.
+export const COVER_REVALIDATE_SECONDS = 604_800;
 
 // ISR: regenerate blog posts at most once per hour.
 export const BLOG_REVALIDATE_SECONDS = 3_600;

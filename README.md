@@ -5,7 +5,7 @@ and information about my work.
 
 Built with Next.js 16, React 19, TypeScript, Tailwind CSS, and MDX. The site
 includes an RSS feed, generated Open Graph images, a plain-text edition for
-`curl`, and a Spotify widget. Blog media is stored in Vercel Blob.
+`curl`, and a now-playing widget. Blog media is stored in Vercel Blob.
 
 ## Local development
 
@@ -36,7 +36,7 @@ never in source control. Only public values should use the `NEXT_PUBLIC_` prefix
 | --- | --- |
 | Blog media | `NEXT_PUBLIC_BLOB_BASE_URL`: public base URL of the Vercel Blob store. Media uploads also require `BLOB_READ_WRITE_TOKEN`. |
 | Resume download | Uses `NEXT_PUBLIC_BLOB_BASE_URL`. The route serves `resume/main.pdf` from the Blob store, uploaded by the resume repository's workflow. |
-| Spotify | `SPOTIFY_CLIENT_ID`, `SPOTIFY_REFRESH_TOKEN`, and `SPOTIFY_AUTH_TOKEN` (base64-encoded client ID and client secret, separated by a colon). |
+| Now playing | `LISTENBRAINZ_USERNAME`: the ListenBrainz profile to read listens from. Artwork comes from Apple's public search API; neither needs a key. |
 
 ## Commands
 
@@ -54,7 +54,7 @@ pnpm media     # Blog media management CLI
 
 ```text
 app/           Pages, layouts, and route handlers
-app/(api)/     Spotify, resume, RSS, and Open Graph routes
+app/(api)/     Now playing, resume, RSS, and Open Graph routes
 components/    UI and MDX components
 content/       Blog posts in MDX
 lib/           Configuration, post loading, media helpers, and utilities

@@ -2,7 +2,7 @@
 
 import useSWR from "swr";
 
-import { SPOTIFY_DEDUP_INTERVAL, SPOTIFY_POLL_INTERVAL } from "@/lib/constants";
+import { TRACK_DEDUP_INTERVAL, TRACK_POLL_INTERVAL } from "@/lib/constants";
 import { cn } from "@/lib/utils";
 
 interface TrackInfo {
@@ -21,10 +21,10 @@ const fetcher = (url: string) =>
 
 export function NowPlaying() {
   const { data, isLoading } = useSWR("/api/track", fetcher, {
-    refreshInterval: SPOTIFY_POLL_INTERVAL,
+    refreshInterval: TRACK_POLL_INTERVAL,
     revalidateOnFocus: true,
     errorRetryCount: 2,
-    dedupingInterval: SPOTIFY_DEDUP_INTERVAL,
+    dedupingInterval: TRACK_DEDUP_INTERVAL,
   });
 
   const trackInfo: TrackInfo | null = data?.trackInfo || null;
@@ -53,7 +53,7 @@ export function NowPlaying() {
         <span className="relative inline-flex size-2 rounded-full bg-accent" />
       </span>
       <span>
-        Listening to {/* Local files have no Spotify page to link to. */}
+        Listening to {/* Not every song has a page to link to. */}
         {trackInfo.songUrl ? (
           <a
             href={trackInfo.songUrl}
