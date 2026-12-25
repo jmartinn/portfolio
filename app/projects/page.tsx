@@ -34,6 +34,7 @@ const projects = [
     description:
       "An open-source payment gateway inspired by Stripe. Currently on ice.",
     tech: ["TypeScript", "Next.js", "PostgreSQL"],
+    href: "https://github.com/strapexlabs/strapex",
   },
   {
     title: "Portfolio",
