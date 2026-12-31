@@ -33,6 +33,7 @@ export async function renderHome(): Promise<string> {
     `${dim("github:")}   https://github.com/jmartinn`,
     `${dim("x:")}        https://x.com/jmartinn`,
     `${dim("email:")}    juamp_m@hotmail.com`,
+    `${dim("resume:")}   https://${SITE}/resume`,
   ].join("\n");
 
   const writing = posts

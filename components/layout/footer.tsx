@@ -1,10 +1,11 @@
 import { NowPlaying } from "@/components/now-playing";
 
 const links = [
-  { href: "https://github.com/jmartinn", label: "GitHub" },
-  { href: "https://x.com/jmartinn", label: "Twitter" },
-  { href: "https://linkedin.com/in/jmartinn", label: "LinkedIn" },
-  { href: "mailto:juamp_m@hotmail.com", label: "Email" },
+  { href: "https://github.com/jmartinn", label: "GitHub", external: true },
+  { href: "https://x.com/jmartinn", label: "Twitter", external: true },
+  { href: "https://linkedin.com/in/jmartinn", label: "LinkedIn", external: true },
+  { href: "mailto:juamp_m@hotmail.com", label: "Email", external: true },
+  { href: "/resume", label: "Resume", external: false },
 ];
 
 export function Footer() {
@@ -16,12 +17,13 @@ export function Footer() {
       <div className="flex flex-col gap-6">
         <NowPlaying />
         <nav className="flex flex-wrap gap-x-4 gap-y-2">
-          {links.map(({ href, label }) => (
+          {links.map(({ href, label, external }) => (
             <a
               key={label}
               href={href}
-              target="_blank"
-              rel="noopener noreferrer"
+              {...(external
+                ? { target: "_blank", rel: "noopener noreferrer" }
+                : {})}
               className="group relative text-sm text-muted-foreground transition-colors duration-200 hover:text-foreground"
             >
               <span>{label}</span>

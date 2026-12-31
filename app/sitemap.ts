@@ -16,5 +16,5 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     url: `${SITE_URL}${route}`,
   }));
 
-  return [...routes, ...blogs];
+  return [...routes, { url: `${SITE_URL}/resume` }, ...blogs];
 }
