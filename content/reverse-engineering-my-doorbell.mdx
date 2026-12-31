@@ -11,7 +11,7 @@ By the end of that Saturday — I was on vacation, nothing better to do — I ha
 
 This is how that went.
 
-> **Note on disclosure.** I reported this to Fermax before publishing and I'm keeping the sensitive details out of this post on purpose — no credentials, no request payloads that aren't in a capture screenshot, no PoC code. Some bits are deliberately vague. I'll update the post once the patch is out.
+> **Note on disclosure.** I reported this to Fermax before publishing and I'm keeping the sensitive details out of this post on purpose — no credentials, no request payloads that aren't in a capture screenshot, no PoC code. Some bits are deliberately vague.
 
 ## No SSL pinning
 
@@ -176,8 +176,6 @@ The REST side is fine — asking for someone else's device data returns 403, the
 
 I've reported this to Fermax with a full write-up and a proof of concept. This post is the public-facing version and deliberately skips the details that would make exploitation easier.
 
-I'll update this section once there's a patch.
-
 ## What I took away from this
 
 - Without certificate pinning, reverse-engineering the whole API took one Saturday. Most of that Saturday was me being confused, not clever.
@@ -187,7 +185,7 @@ I'll update this section once there's a patch.
 
 ---
 
-I'll publish the client source on GitHub once disclosure wraps up. The PoC stays private either way. If you work at Fermax and want those details, email me.
+The client source and the PoC stay private. If you work at Fermax and want those details, email me.
 
 ---
 
