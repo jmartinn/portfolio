@@ -6,7 +6,7 @@ import avatar from "@/public/images/avatar.jpeg";
 export const metadata: Metadata = {
   title: "About",
   description:
-    "About Juan Pedro Martin — frontend engineer at a startup, based in Spain.",
+    "About Juan Pedro Martín — frontend engineer at a startup, based in Spain.",
 };
 
 export default function AboutPage() {
@@ -24,7 +24,7 @@ export default function AboutPage() {
       <article className="prose max-w-none prose-neutral dark:prose-invert">
         <div className="float-right mt-1 mb-4 ml-6 size-32 shrink-0 overflow-hidden rounded-full sm:ml-8 sm:size-48">
           <Image
-            alt="Juan Pedro Martin"
+            alt="Juan Pedro Martín"
             className="size-full scale-[1.4] object-cover"
             src={avatar}
             placeholder="blur"

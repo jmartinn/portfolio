@@ -31,8 +31,8 @@ const caveat = Caveat({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Juan Pedro Martin",
-    template: "%s | Juan Pedro Martin",
+    default: "Juan Pedro Martín",
+    template: "%s | Juan Pedro Martín",
   },
   description:
     "Frontend engineer at a startup. Writing about web development and the things I learn along the way.",
@@ -43,11 +43,11 @@ export const metadata: Metadata = {
     types: { "application/rss+xml": "/rss" },
   },
   openGraph: {
-    title: "Juan Pedro Martin",
+    title: "Juan Pedro Martín",
     description:
       "Frontend engineer at a startup. Writing about web development and the things I learn along the way.",
     url: "./",
-    siteName: "Juan Pedro Martin",
+    siteName: "Juan Pedro Martín",
     locale: "en_US",
     type: "website",
     images: [
@@ -55,12 +55,12 @@ export const metadata: Metadata = {
         url: "/opengraph-image.jpg",
         width: 1200,
         height: 630,
-        alt: "Juan Pedro Martin",
+        alt: "Juan Pedro Martín",
       },
     ],
   },
   keywords: [
-    "Juan Pedro Martin",
+    "Juan Pedro Martín",
     "Frontend Engineer",
     "Web Development",
     "React",
@@ -81,7 +81,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Juan Pedro Martin",
+    title: "Juan Pedro Martín",
     description:
       "Frontend engineer at a startup. Writing about web development and the things I learn along the way.",
     creator: "@jmartinn",
@@ -92,7 +92,7 @@ export const metadata: Metadata = {
   },
   authors: [
     {
-      name: "Juan Pedro Martin",
+      name: "Juan Pedro Martín",
       url: "https://x.com/jmartinn",
     },
   ],

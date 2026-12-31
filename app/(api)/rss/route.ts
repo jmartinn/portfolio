@@ -24,14 +24,14 @@ export async function GET() {
   const rss = `<?xml version="1.0" encoding="UTF-8" ?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Juan Pedro Martin - Blog</title>
+    <title>Juan Pedro Martín - Blog</title>
     <description>Thoughts, guides, and explorations on design, development, and the spaces in between.</description>
     <link>${SITE_URL}</link>
     <atom:link href="${SITE_URL}/rss" rel="self" type="application/rss+xml" />
     <language>en-US</language>
     <lastBuildDate>${new Date().toUTCString()}</lastBuildDate>
-    <managingEditor>juamp_m@hotmail.com (Juan Pedro Martin)</managingEditor>
-    <webMaster>juamp_m@hotmail.com (Juan Pedro Martin)</webMaster>
+    <managingEditor>juamp_m@hotmail.com (Juan Pedro Martín)</managingEditor>
+    <webMaster>juamp_m@hotmail.com (Juan Pedro Martín)</webMaster>
     ${rssItems}
   </channel>
 </rss>`;

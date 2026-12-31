@@ -22,7 +22,7 @@ export async function renderHome(): Promise<string> {
   const info = [
     bold("jmartinn"),
     dim("--------"),
-    `${dim("name:")}     Juan Pedro Martin`,
+    `${dim("name:")}     Juan Pedro Martín`,
     `${dim("role:")}     Frontend Engineer`,
     `${dim("location:")} Spain`,
     `${dim("stack:")}    React · TypeScript · Next.js`,

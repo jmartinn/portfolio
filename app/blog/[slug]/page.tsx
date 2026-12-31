@@ -56,14 +56,14 @@ export async function generateMetadata({
     title: metadata.title,
     description: metadata.summary,
     keywords: metadata.keywords,
-    authors: [{ name: "Juan Pedro Martin", url: "https://x.com/jmartinn" }],
+    authors: [{ name: "Juan Pedro Martín", url: "https://x.com/jmartinn" }],
     openGraph: {
       title: metadata.title,
       description: metadata.summary,
       type: "article",
       publishedTime: publishedTime,
       url: `${SITE_URL}/blog/${slug}`,
-      siteName: "Juan Pedro Martin",
+      siteName: "Juan Pedro Martín",
       images: [
         {
           url: ogImage,
@@ -117,7 +117,7 @@ export default async function Blog({ params }: { params: Params }) {
     author: {
       "@type": "Person",
       "@id": `${SITE_URL}/#person`,
-      name: "Juan Pedro Martin",
+      name: "Juan Pedro Martín",
       url: SITE_URL,
       sameAs: [
         "https://x.com/jmartinn",
@@ -127,7 +127,7 @@ export default async function Blog({ params }: { params: Params }) {
     },
     publisher: {
       "@type": "Person",
-      name: "Juan Pedro Martin",
+      name: "Juan Pedro Martín",
       url: SITE_URL,
     },
     datePublished: new Date(metadata.publishedAt).toISOString(),

@@ -15,7 +15,7 @@ export default async function Page() {
         <div className="mb-8 flex items-center gap-5">
           <div className="size-20 shrink-0 overflow-hidden rounded-full">
             <Image
-              alt="Juan Pedro Martin"
+              alt="Juan Pedro Martín"
               className="size-full scale-[1.4] object-cover"
               src={avatar}
               placeholder="blur"
@@ -26,7 +26,7 @@ export default async function Page() {
           </div>
           <div>
             <h1 className="font-serif text-2xl font-medium tracking-tight text-foreground">
-              Juan Pedro Martin
+              Juan Pedro Martín
             </h1>
             <p className="text-muted-foreground">Frontend Engineer</p>
           </div>
