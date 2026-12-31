@@ -50,7 +50,6 @@ export async function generateMetadata({
   const { metadata } = postData;
 
   const publishedTime = new Date(metadata.publishedAt).toISOString();
-  const ogImage = `${SITE_URL}/og?title=${encodeURIComponent(metadata.title)}`;
 
   return {
     title: metadata.title,
@@ -64,21 +63,12 @@ export async function generateMetadata({
       publishedTime: publishedTime,
       url: `${SITE_URL}/blog/${slug}`,
       siteName: "Juan Pedro Martín",
-      images: [
-        {
-          url: ogImage,
-          width: 1920,
-          height: 1080,
-          alt: metadata.title,
-        },
-      ],
     },
     twitter: {
       card: "summary_large_image",
       title: metadata.title,
       description: metadata.summary,
       creator: "@jmartinn",
-      images: [ogImage],
     },
   };
 }

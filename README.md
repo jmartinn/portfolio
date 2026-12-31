@@ -54,7 +54,7 @@ pnpm media     # Blog media management CLI
 
 ```text
 app/           Pages, layouts, and route handlers
-app/(api)/     Now playing, resume, RSS, and Open Graph routes
+app/(api)/     Now playing, resume, and RSS routes
 components/    UI and MDX components
 content/       Blog posts in MDX
 lib/           Configuration, post loading, media helpers, and utilities

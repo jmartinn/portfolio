@@ -50,14 +50,6 @@ export const metadata: Metadata = {
     siteName: "Juan Pedro Martín",
     locale: "en_US",
     type: "website",
-    images: [
-      {
-        url: "/opengraph-image.jpg",
-        width: 1200,
-        height: 630,
-        alt: "Juan Pedro Martín",
-      },
-    ],
   },
   keywords: [
     "Juan Pedro Martín",
@@ -85,7 +77,6 @@ export const metadata: Metadata = {
     description:
       "Frontend engineer at a startup. Writing about web development and the things I learn along the way.",
     creator: "@jmartinn",
-    images: ["/opengraph-image.jpg"],
   },
   verification: {
     google: "Fyg64Q58kWDqARPWRbdy4uCuy8ENcCPHLITkRgRzyW4",

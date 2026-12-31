@@ -23,5 +23,5 @@ export default function proxy(request: NextRequest) {
 export const config = {
   // Everything except internals, API routes, files, /plain itself, and
   // routes whose real payload is already terminal-friendly (feed, resume).
-  matcher: ["/((?!_next|api|plain|og|rss|resume|.*\\..*).*)"],
+  matcher: ["/((?!_next|api|plain|rss|resume|.*\\..*).*)"],
 };
