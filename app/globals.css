@@ -132,6 +132,31 @@ html {
   background-color: var(--shiki-dark-bg);
 }
 
+/* Raise Shiki tokens that fail AA on the code-block backgrounds.
+   Shiki writes --shiki-light / --shiki-dark as inline styles, so a
+   stylesheet cannot replace those variables. Override color instead. */
+html:not(.dark) .prose pre span[style*='--shiki-light:#56949F' i] {
+  color: #2f5c64 !important;
+}
+html:not(.dark) .prose pre span[style*='--shiki-light:#797593' i] {
+  color: #5c596e !important;
+}
+html:not(.dark) .prose pre span[style*='--shiki-light:#907AA9' i] {
+  color: #6b587f !important;
+}
+html:not(.dark) .prose pre span[style*='--shiki-light:#9893A5' i] {
+  color: #5f5a6b !important;
+}
+html:not(.dark) .prose pre span[style*='--shiki-light:#D7827E' i] {
+  color: #9a4f4c !important;
+}
+html:not(.dark) .prose pre span[style*='--shiki-light:#EA9D34' i] {
+  color: #8a5a12 !important;
+}
+.dark .prose pre span[style*='--shiki-dark:#6A737D' i] {
+  color: #9aa3ad !important;
+}
+
 /* Code blocks with warm styling */
 .prose pre {
   @apply rounded-lg overflow-x-auto border border-border bg-background;
