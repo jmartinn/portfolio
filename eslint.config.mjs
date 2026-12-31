@@ -64,9 +64,18 @@ const eslintConfig = defineConfig([
           alphabetize: {
             order: "asc",
             caseInsensitive: true,
+            orderImportKind: "asc",
+          },
+          named: {
+            enabled: true,
+            types: "types-first",
           },
         },
       ],
+      "import/first": "error",
+      "import/newline-after-import": "error",
+      "import/no-duplicates": ["error", { "prefer-inline": false }],
+      "import/consistent-type-specifier-style": ["error", "prefer-top-level"],
       "import/no-unresolved": "error",
       "import/no-absolute-path": "error",
     },
@@ -75,6 +84,13 @@ const eslintConfig = defineConfig([
   {
     files: ["**/*.ts", "**/*.tsx"],
     rules: {
+      "@typescript-eslint/consistent-type-imports": [
+        "error",
+        {
+          prefer: "type-imports",
+          fixStyle: "separate-type-imports",
+        },
+      ],
       "import/no-unresolved": [
         "error",
         {

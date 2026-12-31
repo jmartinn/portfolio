@@ -1,8 +1,10 @@
 import type React from "react";
-import { type AnchorHTMLAttributes, createElement } from "react";
+import type { AnchorHTMLAttributes } from "react";
+import { createElement } from "react";
 
 import type { MDXComponents } from "mdx/types";
-import Image, { type ImageProps } from "next/image";
+import type { ImageProps } from "next/image";
+import Image from "next/image";
 import Link from "next/link";
 
 import { ForecastTimeline } from "@/components/blog/diagrams/forecast-timeline";

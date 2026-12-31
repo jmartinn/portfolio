@@ -3,7 +3,7 @@
 import { useSyncExternalStore } from "react";
 
 import { play } from "cuelume";
-import { motion, AnimatePresence } from "motion/react";
+import { AnimatePresence, motion } from "motion/react";
 import { useTheme } from "next-themes";
 
 import { cn } from "@/lib/utils";

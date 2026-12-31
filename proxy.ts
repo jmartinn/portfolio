@@ -1,4 +1,5 @@
-import { NextResponse, type NextRequest } from "next/server";
+import type { NextRequest } from "next/server";
+import { NextResponse } from "next/server";
 
 // Terminal clients identify themselves at the start of the UA string.
 const TERMINAL_UA = /^(curl|wget|httpie|lynx|w3m|links|elinks)[\s/]/i;
